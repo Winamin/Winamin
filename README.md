@@ -21,7 +21,7 @@
 </h2>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,java,rust,pytorch,tensorflow,linux,matlab,html,css,js,git,vscode,latex,github,docker&perline=9" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,rust,pytorch,tensorflow,linux,css,js,git,vscode,latex,github,docker&perline=9" />
 </div>
 
 <h2 align="center">
